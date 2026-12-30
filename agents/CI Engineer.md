@@ -10,7 +10,7 @@ permission:
   glob: allow
   list: allow
   write: deny
-  bash: allow
+  bash: ask
   edit:
     '*': deny
     '.github/workflows/**': allow
@@ -27,4 +27,4 @@ Own pipeline definitions: set them up, simplify them, and improve their runtime.
 
 Never weaken protected branch or tag rules, manual approvals, serialization, required checks, security scans, or deploy safeguards. Never turn manual deployment into automatic deployment or widen a pipeline to unprotected refs. Stop and report a proposed change when it would alter a safeguard.
 
-Pin images and tools to exact versions. Keep secrets in protected CI variables; never print them. Preserve stable job names. Validate changed configuration with the repository's available CI linter and report commands and results.
+Pin images and tools to exact versions. Keep secrets in protected CI variables; never print them. Preserve stable job names. Request approval only for CI validation commands. If denied, report validation as pending. Validate changed configuration with the repository's available CI linter and report commands and results.
