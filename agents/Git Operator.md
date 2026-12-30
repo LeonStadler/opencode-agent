@@ -11,12 +11,17 @@ permission:
   list: allow
   bash:
     '*': deny
-    'git status*': allow
-    'git diff*': allow
-    'git branch*': allow
-    'git switch -c*': allow
-    'git add*': allow
-    'git commit*': allow
+    'git status': allow
+    'git status --short': allow
+    'git diff': allow
+    'git diff --cached --stat': allow
+    'git branch': allow
+    'git branch --show-current': allow
+    'git branch *': ask
+    'git switch -c *': ask
+    'git add *': ask
+    'git commit': ask
+    'git commit *': ask
     'git push*': ask
     'git reset*': deny
     'git clean*': deny
