@@ -2,6 +2,13 @@
 
 All notable changes to this repository. Format follows `rules/changelog-versioning.md`.
 
+## Version 0.7.1 — 2026-12-30
+
+### Fixes
+
+- Restricted automatic Git commands to specific inspections in `agents/Git Operator.md` and required approval for supported writes.
+- Required shell approval for CI validation in `agents/CI Engineer.md` and read-only reruns in `agents/Verifier.md`, including reporting when approval is denied.
+
 ## Version 0.7.0 — 2026-11-17
 
 ### Features
